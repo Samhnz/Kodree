@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Project "white": a small Express 4 API (users and health endpoints) used as the starter for the Claude Code course. `README.md` holds the course assignment.
+A small Express 4 API (users and health endpoints) used as the starter for the Claude Code course. `README.md` holds the course assignment.
 
 ## Commands
 
