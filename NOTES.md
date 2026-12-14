@@ -10,13 +10,13 @@ I left out anything obvious from the code, the course tasks in `README.md` (they
 
 - **Allow:** `npm test` and `npm run lint`. I run them often.
 - **Ask:** `git push`, so publishing changes needs my confirmation.
-- **Deny:** reading `.env`, and `git push --force`.
+- **Deny:** reading `.env`, `git push --force` and `git push -f`.
 
 Without the deny rules, Claude could read real secrets from `.env` into a session, or a force-push could overwrite commits on the remote and lose other people's work.
 
 The shell rules are written for both Bash and PowerShell, because I work on Windows and a `Bash(...)` rule does not cover PowerShell commands.
 
-One limit: the force-push rule only matches commands that start with `git push --force`. `git push -f`, or `--force` at the end, only reaches the ask rule, so I still read push prompts before approving them.
+One limit: the force-push rules only match commands that start with `git push --force` or `git push -f`. With the flag later in the command, such as `git push origin main --force`, it only reaches the ask rule, so I still read push prompts before approving them.
 
 ## Verification
 
